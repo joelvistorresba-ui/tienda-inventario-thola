@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login Victory Sport</title>
+</head>
+<body class="fondo-login">
+
+<div class="caja-login">
+
+    <h2>Victory Sport</h2>
+
+    <!-- LOGIN -->
+    <form id="form-login" onsubmit="return iniciarSesion()">
+
+        <input type="email" id="correo" placeholder="Correo">
+
+        <input type="password" id="clave" placeholder="Contraseña">
+
+        <button type="submit">Entrar</button>
+
+        <div class="opciones-login">
+
+            <p class="texto-link">
+                ¿Olvidaste tu contraseña?
+            </p>
+
+            <p class="link-registro" onclick="mostrarRegistro()">
+                Registrarse
+            </p>
+
+        </div>
+
+        <p id="mensaje-error"></p>
+
+    </form>
+
+    <!-- REGISTRO -->
+    <form id="form-registro" class="ocultar" onsubmit="return registrarUsuario()">
+
+        <input type="text" id="nuevo-usuario" placeholder="Nombre">
+
+        <input type="email" id="nuevo-correo" placeholder="Correo">
+
+        <input type="password" id="nueva-clave" placeholder="Contraseña">
+
+        <button type="submit">Crear Cuenta</button>
+
+        <p class="link-registro" onclick="volverLogin()">
+            Volver al Login
+        </p>
+
+        <p id="mensaje-registro"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

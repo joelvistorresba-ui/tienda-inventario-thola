@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Victory Sport</title>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <!-- MENU -->
+    <aside class="menu-lateral">
+
+        <h2>Victory Sport</h2>
+
+        <ul>
+            <li onclick="cambiarVista('panel')">Panel</li>
+            <li onclick="cambiarVista('productos')">Productos</li>
+            <li onclick="cambiarVista('reportes')">Reportes</li>
+            <li onclick="cambiarVista('usuarios')">Usuarios</li>
+        </ul>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="principal">
+
+        <!-- HEADER -->
+        <header class="barra-superior">
+
+            <!-- LOGO -->
+            <div class="header-logo">
+
+                <img src="img/logo.jpg" alt="Logo">
+
+                
+
+            </div>
+
+            <!-- BUSCADOR -->
+            <div class="buscador">
+
+                <span>🔍</span>
+
+                <input type="text" placeholder="Buscar...">
+
+            </div>
+
+            <!-- MENU -->
+            <div class="menu-hamburguesa">
+
+                ☰
+
+            </div>
+
+        </header>
+
+        <!-- PANEL -->
+        <section id="panel" class="vista">
+
+            <div class="panel-bienvenida">
+
+                <h1>Bienvenido a Victory Sport</h1>
+
+                <p>Sistema de control deportivo</p>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+        <section id="productos" class="vista ocultar">
+
+            <h2>Registro de Productos</h2>
+
+            <div class="formulario">
+
+                <input type="text" id="producto" placeholder="Producto">
+
+                <input type="number" id="stock" placeholder="Cantidad">
+
+                <button onclick="guardarProducto()">
+                    Guardar
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Editar</th>
+                        <th>Eliminar</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabla-productos"></tbody>
+
+            </table>
+
+        </section>
+
+        <!-- REPORTES -->
+        <section id="reportes" class="vista ocultar">
+
+            <h2>Reportes</h2>
+
+            <div class="tarjetas">
+
+                <div class="tarjeta">
+                    <h4>Total Productos</h4>
+                    <p id="total-productos">0</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h4>Stock Total</h4>
+                    <p id="stock-total">0</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h4>Productos Bajos</h4>
+                    <p id="stock-bajo">0</p>
+                </div>
+
+            </div>
+
+            <h3>Listado</h3>
+
+            <ul id="lista-reportes"></ul>
+
+        </section>
+
+        <!-- USUARIOS -->
+        <section id="usuarios" class="vista ocultar">
+
+            <h2>Usuarios Registrados</h2>
+
+            <div class="formulario">
+
+                <input type="text" id="usuario-nombre" placeholder="Nombre">
+
+                <input type="email" id="usuario-correo" placeholder="Correo">
+
+                <button onclick="guardarUsuario()">
+                    Guardar
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Editar</th>
+                        <th>Eliminar</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabla-usuarios"></tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
